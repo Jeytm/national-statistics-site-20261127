@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — Portal Statistik Nasional Indonesia</title>
+<meta name="description" content="Angka resmi Indonesia: penduduk, ekonomi, tenaga kerja, dan pembangunan, lengkap dengan sumber dan tahunnya.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">N</span><span>NusaStat<small>Portal Statistik Nasional Indonesia</small></span></a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="#/" data-route="">Beranda</a>
+      <a href="#/population" data-route="population">Penduduk</a>
+      <a href="#/economy" data-route="economy">Ekonomi</a>
+      <a href="#/labour" data-route="labour">Tenaga Kerja</a>
+      <a href="#/regions" data-route="regions">Daerah</a>
+      <a href="#/releases" data-route="releases">Rilis</a>
+      <a href="#/sources" data-route="sources">Sumber Data</a>
+    </nav>
+  </div>
+</header>
+<main id="view"></main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>NusaStat</strong> — portal statistik independen. Angka yang ditampilkan berasal dari publikasi resmi
+    Badan Pusat Statistik (BPS), Bank Indonesia, dan World Bank; setiap angka mencantumkan sumber dan tahunnya.</p>
+    <p>NusaStat bukan situs pemerintah dan tidak berafiliasi dengan BPS. Diperbarui 27 November 2026.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+</body>
+</html>
